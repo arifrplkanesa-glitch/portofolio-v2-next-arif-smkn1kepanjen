@@ -15,11 +15,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
- title: {
- default: "Arif Dwi Putranda | Portofolio",
- template: "%s | Arif Dwi Putranda",
- },
- description: "Portofolio Arif Dwi Putranda, siswa SMK calon Junior Web Developer di Kelas Industri UBIG.",
+  title: {
+    default: "arif dwi putranda | Portofolio",
+    template: "%s | arf dwi putranda",
+  },
+  description:
+    "Portofoli arif dwi putranda, siswa SMK calon Junior Web Developer di Kelas Industri UBIG.",
 };
 
 export default function RootLayout({ children }) {

@@ -1,5 +1,22 @@
+import Link from "next/link";
 import Hero from "@/components/Hero";
+import ProyekCard from "@/components/ProyekCard";
 import SkillCard from "@/components/SkillCard";
+import { proyek } from "@/data/proyek";
+
+const proyekTerbaru = proyek.slice(-3);
+<section className="mt-10">
+ <h2 className="mb-4 text-2xl font-bold text-utama">Proyek
+Terbaru</h2>
+ <div className="grid gap-6 md:grid-cols-3">
+ {proyekTerbaru.map((item) => (
+ <ProyekCard key={item.slug} proyek={item} />
+ ))}
+ </div>
+ <Link href="/proyek" className="mt-6 inline-block rounded-lg bgutama px-5 py-2 font-semibold text-white">
+ Lihat semua proyek
+ </Link>
+</section>
 
 const skills = [
   { nama: "HTML", level: "Menengah" },

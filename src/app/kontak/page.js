@@ -1,10 +1,49 @@
-export default function Kontak() {
- return (
- <main className="mx-auto max-w-5xl px-4 py-10">
- <h1 className="text-3xl font-bold text-utama
-md:text-4xl">Hubungi Saya</h1>
- <p className="mt-3 text-lg text-gray-700">Halaman ini akan
-berisi form kontak.</p>
- </main>
- );
+
+export default function KontakPage() {
+  return (
+    <main className="min-h-screen p-8">
+      <h1 className="mb-6 text-2xl font-bold">
+        Form Kontak
+      </h1>
+
+      <form className="space-y-4">
+        <div>
+          <label htmlFor="nama" className="block font-semibold">
+            Nama lengkap
+          </label>
+
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="arif dwi putranda"
+            required
+            className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2"
+          />
+        </div>
+
+        <div>
+          <label htmlFor="email" className="block font-semibold">
+            Email
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="contoh@email.com"
+            required
+            className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2"
+          />
+        </div>
+
+        <button
+          type="submit"
+          className="rounded-lg bg-blue-600 px-5 py-2 text-white hover:bg-blue-700"
+        >
+          Kirim
+        </button>
+      </form>
+    </main>
+  );
 }

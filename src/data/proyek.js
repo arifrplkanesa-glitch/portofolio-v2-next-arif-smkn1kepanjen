@@ -1,11 +1,10 @@
-
 export const proyek = [
   {
     slug: "halaman-profil",
     judul: "Halaman Profil Pertama",
     kategori: "HTML",
     minggu: "Minggu 01",
-    gambar: "/proyek-profil.png",
+    gambar: "/proyek/proyek-profil.png",
     deskripsi: "Halaman web pertama saya, dibuat dengan HTML dasar.",
     fitur: [
       "Judul dan paragraf perkenalan dengan h1 dan p",
