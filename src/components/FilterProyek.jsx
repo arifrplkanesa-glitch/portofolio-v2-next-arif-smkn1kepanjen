@@ -1,0 +1,56 @@
+"use client";
+import { useState } from "react";
+import ProyekCard from "@/components/ProyekCard";
+const daftarKategori = ["Semua", "HTML", "CSS", "JavaScript", "Next.js"];
+
+const tombolBiasa = "rounded-full border border-utama px-4 py-1 text-sm font-semibold text-utama";
+const tombolAktif = "rounded-full border border-aksen bg-aksen px-4 py-1 text-sm font-semibold text-white";
+
+export default function FilterProyek({ proyek }) {
+  const [kategori, setKategori] = useState("Semua");
+  const [kata, setKata] = useState("");
+
+  const kataKecil = kata.toLowerCase();
+  const hasil = proyek.filter((p) => {
+    const cocokKategori = kategori === "Semua" || p.kategori === kategori;
+    const cocokKata = p.judul.toLowerCase().includes(kataKecil);
+    return cocokKategori && cocokKata;
+  });
+
+  return (
+    <>
+      <div className="mt-6 flex flex-wrap gap-2">
+        {daftarKategori.map((namaKategori) => (
+          <button
+            key={namaKategori}
+            type="button"
+            onClick={() => setKategori(namaKategori)}
+            className={kategori === namaKategori ? tombolAktif : tombolBiasa}
+          >
+            {namaKategori}
+          </button>
+        ))}
+      </div>
+
+      <div className="mt-6">
+        <label htmlFor="cari" className="block font-semibold">
+          Cari proyek
+        </label>
+        <input
+          type="text"
+          id="cari"
+          value={kata}
+          onChange={(e) => setKata(e.target.value)}
+          placeholder="Contoh: kalkulator"
+          className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 md:w-80"
+        />
+      </div>
+
+      <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {hasil.map((proyekItem) => (
+          <ProyekCard key={proyekItem.id} proyek={proyekItem} />
+        ))}
+      </div>
+    </>
+  );
+}
