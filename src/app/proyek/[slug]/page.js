@@ -9,7 +9,7 @@ export default async function DetailProyek({ params }) {
  <Link href="/proyek" className="text-sm font-semibold textaksen hover:underline">
  &larr; Kembali ke daftar proyek
  </Link>
- <h1 className="mt-4 text-3xl font-bold text-utama
+ <h1 className="mt-4 text-3xl font-bold text-utama dark:textsky-200 dark:text-sky-200
 md:text-4xl">{item.judul}</h1>
  <p className="mt-2 text-gray-600">
  {item.kategori} &middot; Dibuat di {item.minggu}
@@ -23,7 +23,7 @@ md:text-4xl">{item.judul}</h1>
  className="mt-6 h-auto w-full rounded-xl border bordergray-200"
  />
  <p className="mt-6 text-lg">{item.deskripsi}</p>
- <h2 className="mt-8 text-2xl font-bold text-utama">Yang Saya
+ <h2 className="mt-8 text-2xl font-bold text-utama dark:textsky-200 dark:text-sky-200">Yang Saya
 Pelajari</h2>
  <ul className="mt-3 list-disc pl-5">
  {item.fitur.map((f) => (

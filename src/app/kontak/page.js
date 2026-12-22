@@ -20,7 +20,7 @@ export default function KontakPage() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
 
           {/* Form Kontak */}
-          <div className="rounded-xl bg-white p-6 shadow-sm md:col-span-2">
+          <div className="rounded-xl bg-white dark:bg-gray-800 p-6 shadow-sm md:col-span-2">
 
             <form className="space-y-4">
 
@@ -39,7 +39,7 @@ export default function KontakPage() {
                   name="nama"
                   placeholder="Masukkan nama lengkap"
                   required
-                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 text-sm outline-none focus:border-blue-500"
+                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-800 p-2 text-sm outline-none focus:border-blue-500"
                 />
               </div>
 
@@ -58,7 +58,7 @@ export default function KontakPage() {
                   name="email"
                   placeholder="nama@email.com"
                   required
-                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 text-sm outline-none focus:border-blue-500"
+                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-800 p-2 text-sm outline-none focus:border-blue-500"
                 />
               </div>
 
@@ -77,7 +77,7 @@ export default function KontakPage() {
                   name="telepon"
                   placeholder="08xxxxxxxxxx"
                   required
-                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 text-sm outline-none focus:border-blue-500"
+                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-800 p-2 text-sm outline-none focus:border-blue-500"
                 />
               </div>
 
@@ -95,7 +95,7 @@ export default function KontakPage() {
                   name="keperluan"
                   required
                   defaultValue=""
-                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 text-sm text-slate-700 outline-none focus:border-blue-500"
+                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-800 p-2 text-sm text-slate-700 outline-none focus:border-blue-500"
                 >
                   <option value="" disabled>
                     -- Pilih Keperluan --
@@ -134,7 +134,7 @@ export default function KontakPage() {
                   rows="5"
                   placeholder="Tulis pesan Anda..."
                   required
-                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 text-sm outline-none focus:border-blue-500"
+                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-800 p-2 text-sm outline-none focus:border-blue-500"
                 />
               </div>
 
@@ -155,7 +155,7 @@ export default function KontakPage() {
           </div>
 
           {/* Informasi Kontak */}
-          <div className="h-fit rounded-xl bg-white p-6 shadow-sm">
+          <div className="h-fit rounded-xl bg-white dark:bg-gray-800 p-6 shadow-sm">
 
             <h2 className="mb-4 text-lg font-bold text-slate-800">
               Temukan Saya di

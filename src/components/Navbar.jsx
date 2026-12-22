@@ -1,4 +1,8 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import TombolTema from "@/components/TombolTema";
 const menu = [
  { href: "/", label: "Beranda" },
  { href: "/tentang", label: "Tentang" },
@@ -23,6 +27,7 @@ hover:text-white">
  </li>
  ))}
  </ul>
+ <TombolTema />
  </nav>
  </header>
  );

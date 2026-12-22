@@ -4,7 +4,7 @@ export default function ProyekCard({ proyek }) {
  return (
  <Link
  href={`/proyek/${proyek.slug}`}
- className="block overflow-hidden rounded-xl border bordergray-200 bg-white shadow-sm hover:shadow-md"
+ className="block overflow-hidden rounded-xl border bordergray-200 bg-white dark:bg-gray-800 shadow-sm hover:shadow-md"
  >
  <Image
  src={proyek.gambar}
@@ -14,8 +14,8 @@ export default function ProyekCard({ proyek }) {
  className="h-auto w-full"
  />
  <div className="p-5">
- <span className="rounded-full bg-latar px-3 py-1 text-xs
-font-semibold text-utama">{proyek.kategori}</span>
+ <span className="rounded-full bg-latar dark:bg-gray-900  dark:bg-gray-900 px-3 py-1 text-xs
+font-semibold text-utama dark:textsky-200 dark:text-sky-200">{proyek.kategori}</span>
  <h3 className="mt-3 text-lg font-semibold textutama">{proyek.judul}</h3>
  <p className="mt-1 text-sm text-gray-600">{proyek.deskripsi}
 </p>

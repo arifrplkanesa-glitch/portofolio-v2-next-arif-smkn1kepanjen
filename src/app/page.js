@@ -6,7 +6,7 @@ import { proyek } from "@/data/proyek";
 
 const proyekTerbaru = proyek.slice(-3);
 <section className="mt-10">
- <h2 className="mb-4 text-2xl font-bold text-utama">Proyek
+ <h2 className="mb-4 text-2xl font-bold text-utama dark:textsky-200 dark:text-sky-200">Proyek
 Terbaru</h2>
  <div className="grid gap-6 md:grid-cols-3">
  {proyekTerbaru.map((item) => (
@@ -38,7 +38,7 @@ export default function Home() {
         />
 
         
-        <section className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+        <section className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-slate-100">
           <h2 className="text-lg font-bold text-slate-900 mb-2">Tentang Saya</h2>
           <p className="text-sm text-slate-600 leading-relaxed">
             Saya senang belajar melalui hal-hal yang saya sukai, mulai dari teknologi hingga dunia kreatif. Bagi saya, setiap proyek adalah kesempatan untuk mencoba, berkembang, dan menciptakan sesuatu yang baru.
@@ -47,7 +47,7 @@ export default function Home() {
 
        
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+          <div className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-slate-100">
             <h2 className="text-lg font-bold text-slate-900 mb-4">Hobi</h2>
             <ol className="list-decimal list-inside text-sm text-slate-600 space-y-2">
               <li>Bermain game</li>
@@ -57,7 +57,7 @@ export default function Home() {
             </ol>
           </div>
 
-          <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+          <div className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-slate-100">
             <h2 className="text-lg font-bold text-slate-900 mb-4">Cita-cita</h2>
             <ol className="list-decimal list-inside text-sm text-slate-600 space-y-2">
               <li>Menuntaskan pendidikan SMK</li>
@@ -70,7 +70,7 @@ export default function Home() {
         </div>
 
         
-        <section className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+        <section className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-slate-100">
           <h2 className="text-lg font-bold text-slate-900 mb-4">Keahlian</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {skills.map((skill) => (
@@ -84,7 +84,7 @@ export default function Home() {
         </section>
 
         
-        <section className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
+        <section className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
           <h2 className="text-lg font-bold text-slate-900 mb-4">Jadwal Belajar</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">

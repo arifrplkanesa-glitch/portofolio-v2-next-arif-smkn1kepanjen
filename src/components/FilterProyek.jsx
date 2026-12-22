@@ -3,7 +3,7 @@ import { useState } from "react";
 import ProyekCard from "@/components/ProyekCard";
 const daftarKategori = ["Semua", "HTML", "CSS", "JavaScript", "Next.js"];
 
-const tombolBiasa = "rounded-full border border-utama px-4 py-1 text-sm font-semibold text-utama";
+const tombolBiasa = "rounded-full border border-utama dark:bordersky-200 px-4 py-1 text-sm font-semibold text-utama dark:textsky-200 dark:text-sky-200";
 const tombolAktif = "rounded-full border border-aksen bg-aksen px-4 py-1 text-sm font-semibold text-white";
 
 export default function FilterProyek({ proyek }) {
@@ -42,7 +42,7 @@ export default function FilterProyek({ proyek }) {
           value={kata}
           onChange={(e) => setKata(e.target.value)}
           placeholder="Contoh: kalkulator"
-          className="mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 md:w-80"
+          className="mt-1 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-800 p-2 md:w-80"
         />
       </div>
 
